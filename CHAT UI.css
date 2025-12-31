@@ -1,0 +1,112 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #e5ddd5;
+}
+
+.app {
+    width: 900px;
+    height: 520px;
+    display: flex;
+    background: white;
+}
+
+.contacts {
+    width: 280px;
+    background: #f0f2f5;
+    border-right: 1px solid #ddd;
+}
+
+.c-head {
+    padding: 15px;
+    background: #075e54;
+    color: white;
+}
+
+.person {
+    padding: 15px;
+    border-bottom: 1px solid #ddd;
+}
+
+.active {
+    background: #e9edef;
+}
+
+.chat {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.top {
+    padding: 15px;
+    background: #f0f2f5;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.icons span {
+    margin-left: 15px;
+}
+
+.messages {
+    flex: 1;
+    padding: 15px;
+    background: #e5ddd5;
+}
+
+.msg {
+    max-width: 60%;
+    padding: 8px 12px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    font-size: 14px;
+    position: relative;
+}
+
+.left {
+    background: white;
+}
+
+.right {
+    background: #dcf8c6;
+    margin-left: auto;
+}
+
+.time {
+    display: block;
+    font-size: 10px;
+    color: #555;
+    text-align: right;
+    margin-top: 4px;
+}
+
+.input {
+    display: flex;
+    padding: 10px;
+    background: #f0f2f5;
+}
+
+.input input {
+    flex: 1;
+    padding: 8px;
+    border: none;
+}
+
+.input button {
+    margin-left: 10px;
+    border: none;
+    padding: 8px 14px;
+    background: #075e54;
+    color: white;
+}
